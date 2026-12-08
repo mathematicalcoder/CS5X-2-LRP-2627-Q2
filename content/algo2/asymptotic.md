@@ -12,7 +12,7 @@ author="Lawrence Cereñado"
 
 <h2>Asymptotic Notations</h2>
 
-<h2>Big O notation</h2>
+<h3>Big O notation</h3>
 <p style = "text-align:left-align"> Given two functions $f(n)$ and $g(n)$, $f(n) \subset O(g(n))$ if there exists positive constants $c$ and $n_0$ wherein: </p> 
 
 $$0\le f(n) \le cg(n), \ \forall n \ge n_0$$
@@ -55,13 +55,13 @@ $$0\le cg(n) \le f(n), \ \forall n \ge n_0$$
 
 <p style = "text-align:left-align"> Intuitively, this means that eventually, there will be a size ($n_0$) wherein for all size values greater than or equal to it, $f(n)$ will always be greater than or equal to $cg(n)$ for some constant $c$. </p>
 
-<p style = "text-align:left-align"> Here’s a visual example, where $f(n)=x+2$ and $g(n) = $\log (2x) + 3 $</p>
+<p style = "text-align:left-align"> Here’s a visual example, where $f(n)=n+2$ and $g(n) = \log (2n) + 3 $</p>
 
 <img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis4.png">
 
-<p style = "text-align:left-align"> For some constant $c$ (in this case we let it be equal to 1), at the n-value $n_0$ (approximately 1.47), and for all after n-values after it, $cg(n) le f(n)$, serving as a “lower bound” for f(n), and we can conclude that $f(n) \subset \Omega(g(n))$. </p>
+<p style = "text-align:left-align"> For some constant $c$ (in this case we let it be equal to 1), at the n-value $n_0$ (approximately 1.47), and for all after n-values after it, $cg(n) \le f(n)$, serving as a “lower bound” for f(n), and we can conclude that $f(n) \subset \Omega(g(n))$. </p>
 
-<h2>Big θ notation</h2>
+<h3>Big θ notation</h3>
 
 <p style = "text-align:left-align"> Given two functions $f(n)$ and $g(n)$, $f(n) \subset \Theta(g(n))$ if there exists positive constants $c_1, c_2$ and $n_0$ wherein: </p> 
 
@@ -69,7 +69,7 @@ $$c_1g(n) \le f(n) \le c_2 g(n), \ \forall n \ge n_0$$
 
 <p style = "text-align:left-align"> Intuitively, this means that eventually, there will be a size ($n_0$) wherein for all size values greater than it, $f(n)$ will always be greater than $c_1g(n)$ but always lesser than $c_2g(n)$. </p>
 
-<p style = "text-align:left-align"> For example, given the function: $f(n)=(n-1)^3+1$ and $g(x)=(n-1)^3$, if we want to show that $f(n) \subset theta g(n)$, we can pick $c_1=1$ and $c_2=2$, and we see that at $n_0=2$, the inequality is satisfied. In simpler terms, for all values after $n_0$, f(n) is in between $c_1g(n)$ and $c_2g(n)$. </p> 
+<p style = "text-align:left-align"> For example, given the function: $f(n)=(n-1)^3+1$ and $g(x)=(n-1)^3$, if we want to show that $f(n) \subset \Theta g(n)$, we can pick $c_1=1$ and $c_2=2$, and we see that at $n_0=2$, the inequality is satisfied. In simpler terms, for all values after $n_0$, f(n) is in between $c_1g(n)$ and $c_2g(n)$. </p> 
 
 <img src = "https://mathematicalcoder.github.io/CS5X-2-LRP-2627-Q2/images/asymptotic-analysis5.png">
 
